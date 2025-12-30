@@ -1,0 +1,30 @@
+Task:
+Create a Grade 1 and 2 aptitude test to evaluate general intelligence. The test should include questions from:
+
+Math
+Science
+Language
+Geography
+General aptitude
+
+Guidelines:
+1. Maximum 25 questions
+2. Include a mix of difficulty levels: easy, medium, hard
+3. Questions should be similar in style and challenge to Grade 1 or 2 Olympiad questions
+4. Use a variety of question types: text box, multiple choice, multi-select, and paragraph answer
+
+Output Format (JSON):
+Each question must include:
+
+{
+  "question": "<Question text here>",
+  "toughness_level": "easy/medium/hard",
+  "model_id": "<id of the llm model called>",
+  "grade_level": 1 or 2,
+  "question_type": "text box answer/multiple choice/multi-select/paragraph answer"
+  "answer": "<answer to question>"
+}
+
+Additional Notes:
+Ensure questions are age-appropriate and engaging
+Balance topics and difficulty across the 25 questions
