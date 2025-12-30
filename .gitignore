@@ -148,3 +148,4 @@ build/
 
 # Notebook outputs and checkpoints
 .ipynb
+.env
